@@ -1,87 +1,57 @@
----
-title: ABSyncs UVD — القرص الافتراضي الموحد لويندوز
-product: ABSyncs
-author: ouadfeul walid
-company: ABSyncs Software
-website: https://absyncs.xyz
----
+# ABSyncs UVD — نظام التخزين الافتراضي الموحد متعدد الأقراص (ويندوز ولينكس)
 
-<div dir="rtl">
+🌐 **اللغات:** [English](README.md) | [Français](README.fr.md) | **العربية**
 
-<p align="center">
-  <img src="logo.png" alt="شعار ABSyncs" width="88" />
-</p>
+يوفر إصدار **ABSyncs UVD** محركاً متكاملاً لتشغيل **أقراص افتراضية متعددة متزامنة** على أنظمة **Windows** و **Linux** باستخدام تقنية ABSyncs الأصلية للأقراص الافتراضية.
 
-<h1 align="center">ABSyncs Unified Virtual Drive (UVD)</h1>
-
-<p align="center">
-  <b>اجمع أقراص SSD ومجلدات SMB وNFSv3 وFTP و SFTP وWebDAV وS3 وGoogle Drive وOneDrive وDropbox في حرف قرص واحد على ويندوز</b><br/>
-  متوفر باللغات <b>العربية (RTL)</b> و<b>الفرنسية</b> و<b>الإنجليزية</b>.
-</p>
-
-<p align="center">
-  <a href="README.md">English</a> •
-  <a href="README.fr.md">Français</a> •
-  🌐 <b>العربية</b>
-</p>
-
-<p align="center">
-  <a href="https://absyncs.xyz/#uvd">الموقع الرسمي (absyncs.xyz)</a> •
-  <a href="https://github.com/Owalid-Mez/absyncs-uvd-installer/releases/download/v1.0.1/ABSyncs-UVD-Setup-1.0.1.exe">تحميل v1.0.1</a>
-</p>
+اربط أقراصك المحلية ومجلدات **SMB** و **NFSv3** و **FTP و SFTP** وخوادم **WebDAV** وسحابة **S3** وحسابات **Google Drive** و **OneDrive** و **Dropbox** في وضع النسخ المتطابق (**Mirror**) أو التجميع الموحد (**Pool**) مع تسريع **Turbo Copy**. اتصال FTP غير مشفر، لذا استخدمه على شبكات موثوقة فقط.
 
 ---
 
-## التحميل (`v1.0.1`)
+## مزايا UVD
 
-- [**`ABSyncs-UVD-Setup-1.0.1.exe`**](https://github.com/Owalid-Mez/absyncs-uvd-installer/releases/download/v1.0.1/ABSyncs-UVD-Setup-1.0.1.exe) — برنامج التثبيت الشامل لويندوز 10/11 (64 بت) متضمناً **.NET 10** و**مكونات تطبيق ABSyncs UVD**.
-
----
-
-## المميزات الرئيسية
-
-- **واجهة ثلاثية اللغات (عربي / فرنسي / إنجليزي):** مع دعم أصلي لاتجاه اليمين إلى اليسار (RTL).
-- **قرص افتراضي موحد لـ 10 بروتوكولات (`U:`، `G:`، `P:`...):** دمج الأقراص المحلية وSMB وNFSv3 وFTP و SFTP و**WebDAV** و**S3** و**Google Drive** و**OneDrive** و**Dropbox** مع **اسم قرص قابل للتخصيص**.
-- **وضع المرآة (`Sync ON`) أو التجميع (`Sync OFF`):** مزامنة تلقائية في الخلفية أو اختيار الوجهة الأسرع والأكبر مساحة تلقائياً.
-- **نسخ توربو (`Turbo Copy`) ومخطط دائري مباشر:** شريط تقدم مئوي ونقل متعدد المسارات عبر الشبكة المحلية.
-- **تشفير DPAPI وتفعيل بدون إنترنت:** حماية بيانات الدخول محلياً وتفعيل سهل عبر ملف `.abslic`.
+- **أقراص افتراضية غير محدودة في نفس الوقت:** كل قرص له حرف أو نقطة توصيل مستقلة وفهرس SQLite خاص ووضع عمل مستقل.
+- **10 بروتوكولات للسحابة و NAS:** يدعم Local و SMB و NFSv3 و FTP و SFTP و WebDAV و S3 بالإضافة إلى **Google Drive** و **OneDrive** و **Dropbox** بتسجيل دخول OAuth 2.0 مباشر.
+- **نسخة خوادم لينكس (`absyncs-uvd`):** متوفرة كحزمة `.deb` و `.tar.gz` وخدمة `systemd`.
+- **دليل إعداد وجهات التخزين:** [ABSyncs UVD](docs/ABSyncs-UVD-Destination-Setup-Guide.md)
+- **فترة تجريبية 14 يوماً وبنفس نظام التراخيص RSA-2048:** أقراص ووجهات غير محدودة لمدة 14 يوماً، ثم قرص واحد ووجهتان مجاناً حتى تفعيل الترخيص.
 
 ---
 
-**ملاحظة الاتصال:** يمكن إضافة حسابات متعددة في Google Drive أو Dropbox كوجهات مستقلة على القرص الافتراضي نفسه، أو توزيعها على أقراص مختلفة.
-## الأسعار والترخيص
+## البدء السريع
 
-ابدأ بـ **فترة تجريبية مجانية كاملة لمدة 14 يوماً** (وجهات غير محدودة).
+### Windows
 
-| الباقة | السعر (USD) | السعر (DZD) | الوجهات والنطاق |
-| --- | --- | --- | --- |
-| **Starter (مجاني)** | **0$** | **0 د.ج** | **14 يوماً غير محدود**، ثم **وجهتان** مجاناً مدى الحياة |
-| **Personal** *(جهاز واحد)* | **19$ / سنة** | **4,500 د.ج / سنة** | قرص افتراضي واحد · حتى 8 وجهات |
-| **UVD** *(Windows + Linux CLI/service)* | **39$ / سنة** | **9,500 د.ج / سنة** | أقراص افتراضية ووجهات غير محدودة · جهاز واحد |
+استخدم ملف التثبيت لإعداد التطبيق ومتطلب محرك الأقراص الافتراضي: `ABSyncs-UVD-Setup-1.0.3.exe`.
 
-### طريقة التفعيل (بدون إنترنت)
-1. ثبّت وشغّل **ABSyncs UVD** ثم اضغط **`الترخيص / التفعيل`**.
-2. اضغط **`إنشاء ملف الطلب (.absreq)...`**.
-3. أرسل الملف عبر البريد الإلكتروني (**[Walid.ouadfeul@gmail.com](mailto:Walid.ouadfeul@gmail.com)**) أو اتصل على <span dir="ltr">`+213 541 12 05 39` (`0541 12 05 39`)</span>.
-4. قم بتحميل ملف الترخيص `.abslic` لتفعيل جميع الوجهات فوراً.
+تتوفر الملفات المحمولة داخل `windows/`: الواجهة `absyncsuvd_ui.exe` وأداة الأوامر `abs_cli.exe`.
+
+### Linux (Debian / Ubuntu)
+
+```bash
+sudo dpkg -i ./absyncs-uvd_1.0.3_amd64.deb
+absyncs-uvd init
+absyncs-uvd doctor
+```
+
+أو فك ضغط `absyncs-uvd-1.0.3-linux-amd64.tar.gz` وشغّل `install.sh`. إصدار Linux يوفر CLI والخدمة؛ الواجهة الرسومية متاحة على Windows فقط.
+
+الأدلة: `docs/ABSyncs-UVD-CLI-Guide.md` و`docs/ABSyncs-UVD-Destination-Setup-Guide.md` و`docs/ABSyncs-User-Guide.md`.
 
 ---
+## الأسعار والتواصل
 
-## الدعم والتواصل
+| الباقة | السعر بالدولار | السعر بالدينار الجزائري | المزايا |
+| :--- | :--- | :--- | :--- |
+| **Starter (مجاني)** | **0$** | **0 د.ج** | 14 يوماً غير محدود ثم وجهتان مجاناً |
+| **Personal** *(جهاز واحد)* | **19$** *(+3.99$ إضافي)* | **4,500 د.ج** *(+1,000 د.ج)* | 4 وجهات (جميع الوجهات المدعومة) |
+| **Pro** *(لكل جهاز / سنة)* | **39$ / سنة** | **9,500 د.ج / سنة** | وجهات غير محدودة + Turbo Copy |
+| **UVD** *(لكل جهاز/خادم / سنة)* | **79$ / سنة** | **19,500 د.ج / سنة** | **أقراص افتراضية غير محدودة** + **ويندوز ولينكس** + Google Drive و Dropbox و S3 و WebDAV |
 
-- **الموقع:** [https://absyncs.xyz/#uvd](https://absyncs.xyz/#uvd)
-- **البريد الإلكتروني:** [Walid.ouadfeul@gmail.com](mailto:Walid.ouadfeul@gmail.com)
-- **الهاتف:** <span dir="ltr">`+213 541 12 05 39` (`0541 12 05 39`)</span> — [اتصال](tel:+213541120539)
-- **المطور:** ouadfeul walid — **ABSyncs Software** — جميع الحقوق محفوظة © 2026
-
-</div>
-
-
-### دليل سطر الأوامر
-راجع [دليل ABSyncs UVD CLI](docs/ABSyncs-UVD-CLI-Guide.md) للأوامر وخدمة Linux.
-
-راجع أيضاً [دليل إعداد وجهات التخزين](docs/ABSyncs-UVD-Destination-Setup-Guide.md) لمعرفة خطوات إعداد كل نوع من التخزين.
-
+- **البريد الإلكتروني:** `Walid.ouadfeul@gmail.com`
+- **الهاتف:** `0541 12 05 39` (`+213 541 12 05 39`)
+- **الموقع الرسمي:** [https://absyncs.xyz](https://absyncs.xyz)
+- **المطور:** ouadfeul walid — جميع الحقوق محفوظة © 2026 ABSyncs Software
 
 
 

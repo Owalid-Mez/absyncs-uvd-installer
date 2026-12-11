@@ -1,94 +1,58 @@
----
-title: ABSyncs UVD — Disque Virtuel Unifié pour Windows
-product: ABSyncs
-author: ouadfeul walid
-company: ABSyncs Software
-website: https://absyncs.xyz
----
+# ABSyncs UVD — Stockage Virtuel Unifié Multi-Disques (Windows & Linux)
 
-<p align="center">
-  <img src="logo.png" alt="Logo ABSyncs" width="88" />
-</p>
+🌐 **Langues :** [English](README.md) | **Français** | [العربية](README.ar.md)
 
-<h1 align="center">ABSyncs Unified Virtual Drive (UVD)</h1>
+**ABSyncs UVD** étend ABSyncs vers une architecture **multi-disques virtuels illimitée** pour serveurs et postes **Windows** et **Linux**, propulsée par le moteur de lecteur virtuel natif ABSyncs.
 
-<p align="center">
-  <b>Unifiez SSD locaux, SMB, NFSv3, FTP et SFTP, WebDAV, S3, Google Drive, OneDrive &amp; Dropbox sous une seule lettre de lecteur Windows</b><br/>
-  Interface disponible en <b>English</b>, <b>Français</b> &amp; <b>العربية (RTL)</b>.
-</p>
-
-<p align="center">
-  <a href="README.md">English</a> •
-  🌐 <b>Français</b> •
-  <a href="README.ar.md">العربية</a>
-</p>
-
-<p align="center">
-  <a href="https://absyncs.xyz/#uvd">Site officiel (absyncs.xyz)</a> •
-  <a href="https://github.com/Owalid-Mez/absyncs-uvd-installer/releases/download/v1.0.1/ABSyncs-UVD-Setup-1.0.1.exe">Télécharger v1.0.1</a> •
-  <a href="#captures-décran">Captures</a> •
-  <a href="#tarifs--licence">Tarifs &amp; Licence</a>
-</p>
+Montez simultanément plusieurs disques virtuels indépendants (`U:` / `/mnt/absyncs-work` en mode **Miroir**, `V:` / `/mnt/absyncs-media` en mode **Pool combiné**) sur vos stockages **Locaux**, **SMB**, **NFSv3**, **FTP et SFTP**, **WebDAV**, **S3**, **Google Drive**, **OneDrive** et **Dropbox** avec accélération **Turbo Copy**. FTP n'est pas chiffré ; utilisez-le uniquement sur un réseau de confiance.
 
 ---
 
-## Téléchargement (`v1.0.1`)
+## Fonctionnalités UVD
 
-- [**`ABSyncs-UVD-Setup-1.0.1.exe`**](https://github.com/Owalid-Mez/absyncs-uvd-installer/releases/download/v1.0.1/ABSyncs-UVD-Setup-1.0.1.exe) — Installeur Windows 10/11 x64 tout-en-un (**inclut .NET 10 et les composants ABSyncs UVD**).
-
----
-
-## Fonctionnalités clés
-
-- **Application multilingue (EN / FR / AR) :** Interface complète en **Français**, **Anglais** et **Arabe (RTL)**.
-- **Disque virtuel unifié (10 protocoles — `U:`, `G:`, `P:`...) :** Combine locaux, SMB NAS, NFSv3, FTP et SFTP, **WebDAV**, **S3** (AWS S3, R2, MinIO, Wasabi, B2), **Google Drive**, **OneDrive** et **Dropbox** (connexion navigateur OAuth 2.0) avec **nom de volume personnalisable**.
-- **Mode Miroir (`Sync ON`) ou Mode Pool (`Sync OFF`) :** Réplication automatique en arrière-plan ou pool combiné intelligent (**Plus rapide + Plus grand espace libre**).
-- **Turbo Copy & Parallel Chunks :** Copie multi-flux LAN, barre de progression `%` en temps réel et graphique circulaire par destination.
-- **Sécurité DPAPI & Activation hors ligne :** Identifiants chiffrés par session Windows et activation par fichier `.abslic`.
+- **Disques Virtuels Multiples Simultanés :** Lettre Windows ou point de montage Linux dédié, nom de volume, base SQLite, mode Miroir ou Pool, et destinations indépendantes par disque.
+- **10 Protocoles Cloud & NAS Unifiés :** Local, SMB, NFSv3, FTP et SFTP, WebDAV/WebDAVS (Nextcloud, ownCloud, Synology), S3 (AWS S3, R2, MinIO, Wasabi, B2), **Google Drive**, **OneDrive** et **Dropbox** (OAuth 2.0 navigateur & CLI `cloud-auth`).
+- **Distribution Linux (`absyncs-uvd`) :** Archive `.tar.gz`, paquet `.deb` Debian/Ubuntu et service `systemd`.
+- **Guide de configuration des destinations :** [ABSyncs UVD](docs/ABSyncs-UVD-Destination-Setup-Guide.md)
+- **Essai Gratuit 14 Jours & Licence RSA-2048 :** Illimité pendant 14 jours, puis 1 disque virtuel & 2 destinations en mode gratuit jusqu'à activation `.abslic`.
+- **Interface Multilingue :** Anglais, Français et Arabe (RTL inclus).
 
 ---
 
-## Captures d'écran
+## Démarrage rapide
 
-| Interface sombre | Interface claire | Explorateur Windows |
-| --- | --- | --- |
-| ![Interface sombre ABSyncs](screenshots/interface-dark.png) | ![Interface claire ABSyncs](screenshots/interface-light.png) | ![Disque virtuel dans Windows Explorer](screenshots/windows-explorer.png) |
+### Windows
 
----
-**Comptes cloud :** Ajoutez plusieurs comptes Google Drive ou Dropbox comme destinations séparées sur un même disque virtuel, ou répartissez-les sur plusieurs disques.
-## Tarifs & Licence
+Utilisez l’installateur pour installer l’application et son prérequis de lecteur virtuel : `ABSyncs-UVD-Setup-1.0.3.exe`.
 
-Profitez d'un **essai gratuit complet de 14 jours** (destinations illimitées, sans carte bancaire).
+Les exécutables portables sont aussi disponibles dans `windows/` : tableau de bord `absyncsuvd_ui.exe` et CLI `abs_cli.exe`.
 
-| Formule | Tarif (USD) | Tarif (DZD) | Destinations & Portée |
-| --- | --- | --- | --- |
-| **Starter (Gratuit)** | **$0** | **0 DZD** | **14 jours illimités**, puis **2 destinations** gratuites à vie |
-| **Personal** *(1 PC)* | **19 $ / an** | **4 500 DZD / an** | 1 disque virtuel · 8 destinations maximum |
-| **UVD** *(Windows + Linux CLI/service)* | **39 $ / an** | **9 500 DZD / an** | Disques virtuels et destinations illimités · un PC |
+### Linux (Debian / Ubuntu)
 
-### Activation (Hors ligne)
-1. Installez **ABSyncs UVD** puis cliquez sur **`Licence / Activer`**.
-2. Cliquez sur **`Générer fichier demande (.absreq)...`**.
-3. Envoyez votre fichier `.absreq` par email (**[Walid.ouadfeul@gmail.com](mailto:Walid.ouadfeul@gmail.com)**) ou appelez le **`+213 541 12 05 39` (`0541 12 05 39`)**.
-4. Importez le fichier `.abslic` reçu pour débloquer instantanément toutes vos destinations.
+```bash
+sudo dpkg -i ./absyncs-uvd_1.0.3_amd64.deb
+absyncs-uvd init
+absyncs-uvd doctor
+```
+
+Vous pouvez aussi extraire `absyncs-uvd-1.0.3-linux-amd64.tar.gz` et lancer son script `install.sh`. Linux fournit la CLI et le service ; le tableau de bord est réservé à Windows.
+
+Guides : `docs/ABSyncs-UVD-CLI-Guide.md`, `docs/ABSyncs-UVD-Destination-Setup-Guide.md` et `docs/ABSyncs-User-Guide.md`.
 
 ---
+## Tarifs & Contact
 
-## Support & Contact
+| Édition | Tarif USD | Tarif DZD | Inclus |
+| :--- | :--- | :--- | :--- |
+| **Starter (Gratuit)** | **0 $** | **0 DZD** | Essai illimité 14 jours puis 2 destinations gratuites |
+| **Personal** *(V1, 1 PC)* | **19 $** *(+3,99 $/slot)* | **4 500 DZD** *(+1 000 DZD)* | 4 destinations (les 10 backends) |
+| **Pro** *(V1, PC/An)* | **39 $ / an** | **9 500 DZD / an** | Destinations illimitées, Turbo Copy & blocs parallèles |
+| **UVD** *(Poste/An)* | **79 $ / an** | **19 500 DZD / an** | **Disques virtuels illimités**, **Windows + Linux**, Google Drive, Dropbox, S3 & WebDAV |
 
-- **Site web :** [https://absyncs.xyz/#uvd](https://absyncs.xyz/#uvd)
-- **Email :** [Walid.ouadfeul@gmail.com](mailto:Walid.ouadfeul@gmail.com)
-- **Téléphone :** `+213 541 12 05 39` (`0541 12 05 39`) — [Appeler](tel:+213541120539)
-- **Auteur :** ouadfeul walid — **ABSyncs Software** — Copyright © 2026
-
-
-### Documentation CLI
-Consultez le [Guide CLI ABSyncs UVD](docs/ABSyncs-UVD-CLI-Guide.md) pour les commandes et le service Linux.
-
-Consultez aussi le [Guide de configuration des destinations](docs/ABSyncs-UVD-Destination-Setup-Guide.md) pour les étapes de configuration de chaque type de stockage.
-
-
-
+- **Email :** `Walid.ouadfeul@gmail.com`
+- **Téléphone :** `0541 12 05 39` (`+213 541 12 05 39`)
+- **Site web :** [https://absyncs.xyz](https://absyncs.xyz)
+- **Créateur :** ouadfeul walid — © 2026 ABSyncs Software
 
 
 
