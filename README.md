@@ -52,14 +52,6 @@ See `docs/ABSyncs-UVD-CLI-Guide.md`, `docs/ABSyncs-UVD-Destination-Setup-Guide.m
 
 ---
 
-## Pricing & Support
-
-| Edition | USD Price | DZD Price | Highlights |
-| :--- | :--- | :--- | :--- |
-| **Starter (Free)** | **$0** | **0 DZD** | 14-day unlimited trial, then 2 destinations free (1 virtual disk) |
-| **Personal** *(V1, 1 PC)* | **$19** *(+$3.99 extra dest)* | **4,500 DZD** *(+1,000 DZD)* | 4 base destinations (all 10 backends incl. Google Drive, Dropbox, S3, WebDAV) |
-| **Pro** *(V1, Per PC/Year)* | **$39 / year** | **9,500 DZD / year** | Unlimited destinations, Turbo Copy & Parallel Chunks |
-| **UVD** *(Per Machine/Year)* | **$79 / year** | **19,500 DZD / year** | **Unlimited Virtual Disks**, **Windows + Linux Edition**, Mirror & Pool, all 10 backends |
 
 - **Email:** `Walid.ouadfeul@gmail.com`
 - **Phone (Algeria):** `0541 12 05 39` (`+213 541 12 05 39`)
