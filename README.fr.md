@@ -40,14 +40,7 @@ Vous pouvez aussi extraire `absyncs-uvd-1.0.3-linux-amd64.tar.gz` et lancer son 
 Guides : `docs/ABSyncs-UVD-CLI-Guide.md`, `docs/ABSyncs-UVD-Destination-Setup-Guide.md` et `docs/ABSyncs-User-Guide.md`.
 
 ---
-## Tarifs & Contact
 
-| Édition | Tarif USD | Tarif DZD | Inclus |
-| :--- | :--- | :--- | :--- |
-| **Starter (Gratuit)** | **0 $** | **0 DZD** | Essai illimité 14 jours puis 2 destinations gratuites |
-| **Personal** *(V1, 1 PC)* | **19 $** *(+3,99 $/slot)* | **4 500 DZD** *(+1 000 DZD)* | 4 destinations (les 10 backends) |
-| **Pro** *(V1, PC/An)* | **39 $ / an** | **9 500 DZD / an** | Destinations illimitées, Turbo Copy & blocs parallèles |
-| **UVD** *(Poste/An)* | **79 $ / an** | **19 500 DZD / an** | **Disques virtuels illimités**, **Windows + Linux**, Google Drive, Dropbox, S3 & WebDAV |
 
 - **Email :** `Walid.ouadfeul@gmail.com`
 - **Téléphone :** `0541 12 05 39` (`+213 541 12 05 39`)
